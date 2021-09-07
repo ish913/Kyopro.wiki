@@ -2,7 +2,7 @@
 
 (計算量)
 
-- 準備 : <img src="https://latex.codecogs.com/gif.latex?O(n \log \log n) \simeq O(n)" />
+- 準備 : $`O(n \log \log n) \simeq O(n)"`$
 - 計算 : $`O(\log(n))`$
 
 (条件)
